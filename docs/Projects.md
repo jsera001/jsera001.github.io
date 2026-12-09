@@ -29,4 +29,4 @@ has_toc: false
 <span style="font-size:18px">National Research Foundation of Korea</span><br>
 <span style="font-size:14px;">Advisor: <a href="https://parklab.cau.ac.kr">Prof. Joongyull Park</a></span><br>
 <span style="font-size:12px;">MAR. 2022 - DEC. 2023</span><br>
-<span style="font-size:14px;"><i>Research Outcomes:</i> Patent 10-2024-0035418, "Bladeless Air Mobility"</span><br>
+<span style="font-size:14px;"><i>Research Outcomes:</i> Patent (KR)10-3053990, "Bladeless Air Mobility"</span><br>
