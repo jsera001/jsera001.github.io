@@ -7,7 +7,7 @@ nav_order: 4
 
 <span style="font-size:22px; font-weight:bold;">INTERNATIONAL JOURNAL PAPER </span>
 
-[2] **Ra, J.**\*, Yang, S., Kang, N. (2027) "Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design", Aerospace Science and Technology, *Submitted*  <a href="https://arxiv.org/abs/2612.40937">(arxiv)</a>
+[2] **Ra, J.**\*, Yang, S., Kang, N. (2027) "Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design", Aerospace Science and Technology(submitted)  <a href="https://arxiv.org/abs/2612.40937">(arxiv)</a>
 
 [1] Yoo, S.\*, Jeong, L.\*, **Ra, J.**, Lee, D., Yang, S., Jeong, H., Kang, N. (2026) "DeepJEB++: Foundation Model-Driven Large-Scale 3D Engineering Dataset via 2D Latent Space Augmentation", ASME Journal of Mechanical Design(accepted) <a href="https://arxiv.org/html/2606.12994v2">(arxiv)</a>
 
